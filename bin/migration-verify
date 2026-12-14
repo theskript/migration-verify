@@ -1,0 +1,16 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+$autoload = __DIR__ . '/../vendor/autoload.php';
+if (!is_file($autoload)) {
+    fwrite(STDERR, "migration-verify: dependencies are not installed; run composer install\n");
+    exit(2);
+}
+require $autoload;
+
+[$code, $stdout, $stderr] = Alder\MigrationVerify\Cli::run(array_slice($argv, 1));
+fwrite(STDOUT, $stdout);
+fwrite(STDERR, $stderr);
+exit($code);

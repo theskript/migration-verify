@@ -1,0 +1,9 @@
+old,new,status
+/about/membership/,/join,301
+/news/autumn-bulb-order/,/news/bulb-order,302
+/old-plots/,/plots/,301
+/plots/,/projects/community-beds,301
+/tips/,/advice/,301
+/advice/,/tips/,301
+/news/old-photos/,/gallery/,301
+/news/archive/,/about,307

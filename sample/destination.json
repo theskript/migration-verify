@@ -1,0 +1,213 @@
+{
+  "jsonapi": { "version": "1.0" },
+  "data": [
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000011",
+      "attributes": {
+        "drupal_internal__nid": 11,
+        "title": "Alder Garden Club",
+        "status": true,
+        "changed": "2024-03-02T10:15:00+00:00",
+        "path": { "alias": "/home", "langcode": "en" },
+        "body": {
+          "value": "<div class=\"intro\"><p>Welcome to the Alder Garden Club. See the <a href=\"/news/spring-plant-sale\">spring plant sale</a> and the <a href=\"/events\">events calendar</a>.</p></div>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": null }
+      }
+    },
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000012",
+      "attributes": {
+        "drupal_internal__nid": 12,
+        "title": "About the club",
+        "status": true,
+        "changed": "2024-01-15T09:00:00+00:00",
+        "path": { "alias": "/about", "langcode": "en" },
+        "body": {
+          "value": "<p>The club has met on the first Saturday of every month since 1987. Our <a href=\"/join\">membership page</a> explains how to join.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": {
+          "data": [
+            {
+              "type": "file--file",
+              "id": "7d2e9b10-5c33-4f2a-8e07-000000000031",
+              "meta": { "alt": "The clubhouse" }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000013",
+      "attributes": {
+        "drupal_internal__nid": 13,
+        "title": "Membership",
+        "status": true,
+        "changed": "2024-02-10T11:30:00+00:00",
+        "path": { "alias": "/join", "langcode": "en" },
+        "body": {
+          "value": "<p>Annual membership is 20 pounds and includes the seed swap.</p>\n<p>Seeds &amp; cuttings are shared at every meeting. Questions? <a href=\"/about/contact\">Contact us</a>.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": [] }
+      }
+    },
+    {
+      "type": "node--article",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000014",
+      "attributes": {
+        "drupal_internal__nid": 14,
+        "title": "Spring plant sale",
+        "status": true,
+        "changed": "2024-04-01T08:00:00+00:00",
+        "path": { "alias": "/news/spring-plant-sale", "langcode": "en" },
+        "body": {
+          "value": "<p>The sale runs on the second Saturday of May at the village hall.&nbsp;Bring cash and a wheelbarrow.</p><p>All proceeds buy tools for the <a href=\"/projects/community-beds\">community beds</a>.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": [] }
+      }
+    },
+    {
+      "type": "node--article",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000015",
+      "attributes": {
+        "drupal_internal__nid": 15,
+        "title": "Autumn bulb order",
+        "status": true,
+        "changed": "2023-08-20T17:45:00+00:00",
+        "path": { "alias": "/news/bulb-order", "langcode": "en" },
+        "body": {
+          "value": "<p>Orders close at the September meeting. Download the <a href=\"/sites/default/files/bulb-order-form.pdf\">order form</a> or ask at the <a href=\"/about/contact\">village hall</a>.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": [] },
+        "field_attachment": {
+          "data": [
+            { "type": "file--file", "id": "7d2e9b10-5c33-4f2a-8e07-000000000033" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000016",
+      "attributes": {
+        "drupal_internal__nid": 16,
+        "title": "Events",
+        "status": true,
+        "changed": "2024-01-05T12:00:00+00:00",
+        "path": { "alias": "/events", "langcode": "en" },
+        "body": {
+          "value": "<ul>\n<li>Seed swap, first Saturday of March</li>\n<li>Plant sale, second Saturday of May</li>\n<li>Harvest supper, last Friday of October</li>\n</ul>\n<p>Details of the sale are on the <a href=\"/news/spring-plant-sale\">plant sale page</a>.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": [] }
+      }
+    },
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000017",
+      "attributes": {
+        "drupal_internal__nid": 17,
+        "title": "Community beds",
+        "status": true,
+        "changed": "2023-11-12T14:20:00+00:00",
+        "path": { "alias": "/projects/community-beds", "langcode": "en" },
+        "body": {
+          "value": "<p>Twelve raised beds behind the village hall are tended by members. New growers can ask for a bed through the <a href=\"/join\">membership page</a>.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": {
+          "data": [
+            {
+              "type": "file--file",
+              "id": "7d2e9b10-5c33-4f2a-8e07-000000000032",
+              "meta": { "alt": "Raised beds in June" }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "node--page",
+      "id": "3f1c2a40-8b11-4d6e-9a01-000000000018",
+      "attributes": {
+        "drupal_internal__nid": 18,
+        "title": "Contact",
+        "status": true,
+        "changed": "2022-09-30T10:00:00+00:00",
+        "path": { "alias": "/about/contact", "langcode": "en" },
+        "body": {
+          "value": "<p>Leave a note in the box at the village hall, or speak to any committee member at a monthly meeting.</p>",
+          "format": "basic_html",
+          "summary": ""
+        }
+      },
+      "relationships": {
+        "field_image": { "data": [] }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "file--file",
+      "id": "7d2e9b10-5c33-4f2a-8e07-000000000031",
+      "attributes": {
+        "drupal_internal__fid": 31,
+        "filename": "clubhouse.jpg",
+        "uri": { "value": "public://clubhouse.jpg", "url": "/sites/default/files/clubhouse.jpg" },
+        "filemime": "image/jpeg",
+        "filesize": 184320
+      }
+    },
+    {
+      "type": "file--file",
+      "id": "7d2e9b10-5c33-4f2a-8e07-000000000032",
+      "attributes": {
+        "drupal_internal__fid": 32,
+        "filename": "community-beds.jpg",
+        "uri": { "value": "public://community-beds.jpg", "url": "/sites/default/files/community-beds.jpg" },
+        "filemime": "image/jpeg",
+        "filesize": 143872
+      }
+    },
+    {
+      "type": "file--file",
+      "id": "7d2e9b10-5c33-4f2a-8e07-000000000033",
+      "attributes": {
+        "drupal_internal__fid": 33,
+        "filename": "bulb-order-form.pdf",
+        "uri": { "value": "public://bulb-order-form.pdf", "url": "/sites/default/files/bulb-order-form.pdf" },
+        "filemime": "application/pdf",
+        "filesize": 52224
+      }
+    }
+  ]
+}

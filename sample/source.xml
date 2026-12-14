@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Alder Garden Club</title>
+	<link>https://alder.example</link>
+	<description>A community garden club</description>
+	<pubDate>Sat, 02 Mar 2024 10:15:00 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://alder.example</wp:base_site_url>
+	<wp:base_blog_url>https://alder.example</wp:base_blog_url>
+	<generator>https://wordpress.org/?v=6.5</generator>
+
+	<item>
+		<title>Alder Garden Club</title>
+		<link>https://alder.example/home/</link>
+		<pubDate>Sat, 02 Mar 2024 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=11</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Welcome to the Alder Garden Club. See the <a href="https://alder.example/news/spring-plant-sale/">spring plant sale</a> and the <a href="https://alder.example/events/">events calendar</a>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date><![CDATA[2024-03-02 10:15:00]]></wp:post_date>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>About the club</title>
+		<link>https://alder.example/about/</link>
+		<pubDate>Mon, 15 Jan 2024 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=12</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>The club has met on the first Saturday of every month since 1987. Our <a href="https://alder.example/about/membership/">membership page</a> explains how to join.</p>
+<p><img src="https://alder.example/wp-content/uploads/2023/09/clubhouse.jpg" alt="The clubhouse"></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>12</wp:post_id>
+		<wp:post_date><![CDATA[2024-01-15 09:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Membership</title>
+		<link>https://alder.example/about/membership/</link>
+		<pubDate>Sat, 10 Feb 2024 11:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=13</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Annual membership is 20 pounds and includes the seed swap. Seeds &amp; cuttings are shared at every meeting. Questions? <a href="https://alder.example/contact/">Contact us</a>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date><![CDATA[2024-02-10 11:30:00]]></wp:post_date>
+		<wp:post_name><![CDATA[membership]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Spring plant sale</title>
+		<link>https://alder.example/news/spring-plant-sale/</link>
+		<pubDate>Mon, 01 Apr 2024 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?p=14</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>The sale runs on the second Saturday of May at the village hall. Bring cash and a wheelbarrow.</p><p>All proceeds buy tools for the <a href="https://alder.example/projects/community-beds/">community beds</a>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>14</wp:post_id>
+		<wp:post_date><![CDATA[2024-04-01 08:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[spring-plant-sale]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Autumn bulb order</title>
+		<link>https://alder.example/news/autumn-bulb-order/</link>
+		<pubDate>Sun, 20 Aug 2023 17:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?p=15</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Orders close at the September meeting. Download the <a href="https://alder.example/wp-content/uploads/2023/08/bulb-order-form.pdf">order form</a> or ask at the <a href="https://alder.example/contact/">village hall</a>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>15</wp:post_id>
+		<wp:post_date><![CDATA[2023-08-20 17:45:00]]></wp:post_date>
+		<wp:post_name><![CDATA[autumn-bulb-order]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Events</title>
+		<link>https://alder.example/events/</link>
+		<pubDate>Fri, 05 Jan 2024 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=16</guid>
+		<description></description>
+		<content:encoded><![CDATA[<ul><li>Seed swap, first Saturday of March</li><li>Plant sale, second Saturday of May</li><li>Harvest supper, last Friday of October</li></ul><p>Details of the sale are on the <a href="https://alder.example/news/spring-plant-sale/">plant sale page</a>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2024-01-05 12:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[events]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Community beds</title>
+		<link>https://alder.example/projects/community-beds/</link>
+		<pubDate>Sun, 12 Nov 2023 14:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=17</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Twelve raised beds behind the village hall are tended by members. New growers can ask for a bed through the <a href="https://alder.example/about/membership/">membership page</a>.</p>
+<p><img src="https://alder.example/wp-content/uploads/2023/11/community-beds.jpg" alt="Raised beds in June"></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>17</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-12 14:20:00]]></wp:post_date>
+		<wp:post_name><![CDATA[community-beds]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Contact</title>
+		<link>https://alder.example/contact/</link>
+		<pubDate>Fri, 30 Sep 2022 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/?page_id=18</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Leave a note in the box at the village hall, or speak to any committee member at a monthly meeting.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>18</wp:post_id>
+		<wp:post_date><![CDATA[2022-09-30 10:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>clubhouse</title>
+		<link>https://alder.example/about/clubhouse/</link>
+		<pubDate>Sun, 03 Sep 2023 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/wp-content/uploads/2023/09/clubhouse.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>31</wp:post_id>
+		<wp:post_date><![CDATA[2023-09-03 10:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[clubhouse]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>12</wp:post_parent>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:attachment_url><![CDATA[https://alder.example/wp-content/uploads/2023/09/clubhouse.jpg]]></wp:attachment_url>
+	</item>
+
+	<item>
+		<title>community-beds</title>
+		<link>https://alder.example/projects/community-beds/community-beds-2/</link>
+		<pubDate>Sun, 12 Nov 2023 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/wp-content/uploads/2023/11/community-beds.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>32</wp:post_id>
+		<wp:post_date><![CDATA[2023-11-12 14:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[community-beds-2]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>17</wp:post_parent>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:attachment_url><![CDATA[https://alder.example/wp-content/uploads/2023/11/community-beds.jpg]]></wp:attachment_url>
+	</item>
+
+	<item>
+		<title>bulb-order-form</title>
+		<link>https://alder.example/news/autumn-bulb-order/bulb-order-form/</link>
+		<pubDate>Sun, 20 Aug 2023 17:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://alder.example/wp-content/uploads/2023/08/bulb-order-form.pdf</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>33</wp:post_id>
+		<wp:post_date><![CDATA[2023-08-20 17:30:00]]></wp:post_date>
+		<wp:post_name><![CDATA[bulb-order-form]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>15</wp:post_parent>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:attachment_url><![CDATA[https://alder.example/wp-content/uploads/2023/08/bulb-order-form.pdf]]></wp:attachment_url>
+	</item>
+</channel>
+</rss>
